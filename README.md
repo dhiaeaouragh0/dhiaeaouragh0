@@ -1,33 +1,36 @@
 # Dhiaeddine Aouragh
 
-**Full-stack developer in Algiers.** I design, build and host complete web applications, from the server to the interface.
+**Full-stack developer in Algiers.** I build complete web applications, from the interface to the database, and I run the Linux servers they live on.
 
-[Portfolio](https://portfolio.dhiae.space) · [Email](mailto:dhiaeaouragh0@gmail.com) · [WhatsApp](https://wa.me/213555233492)
+[Portfolio](https://portfolio.dhiae.space) · [CV (PDF)](https://portfolio.dhiae.space/CV-Dhiaeddine-Aouragh-EN.pdf) · [Email](mailto:dhiaeaouragh0@gmail.com) · [WhatsApp](https://wa.me/213555233492)
 
 Available for freelance work, jobs and internships.
 
-## What I'm building
+## webdz, online shops for Algerian sellers
 
-**An e-commerce platform for Algerian shops.** One API and one dashboard run several online stores, each with its own domain and design: cash on delivery, delivery prices by wilaya, fraud checks, Telegram order alerts. The code is private, the shops are live:
+[![The webdz dashboard next to the shop it controls, on a phone](webdz.jpg)](https://webdz.dhiae.space)
 
-| Shop | What it is |
-|---|---|
-| [Riha](https://riha.dhiae.space) | Perfumes, in French and Arabic, with a quiz that recommends a scent |
-| [Miska](https://miska.website) | Online store |
-| [Miel d'Or](https://miel.dhiae.space/fr) | Honey, in French and Arabic ([code](https://github.com/dhiaeaouragh0/Miel-d-Or)) |
-| [Bella Maison](https://bella.dhiae.space) | Beauty and home, demo store |
+A seller signs up and gets a shop at their own address, in French and Arabic. Customers order without paying online, and pay when the parcel arrives.
 
-**OUTER.SPACE, an Algerian Counter-Strike 2 server.** [Website](https://skins.dhiae.space) with live status and scoreboard, a Discord bot for VIP subscriptions, and server plugins such as [MapManager](https://github.com/dhiaeaouragh0/MapManager).
+- **For the seller:** products and stock, orders to confirm by phone, delivery prices for each wilaya, promotions, abandoned carts, fraud checks and Telegram order alerts.
+- **Under the hood:** one Node.js and MongoDB API for all the shops, a React dashboard, and a separate Node.js app that draws every shop on the server. Automated tests run before the API and the shops go live, and a release that fails to start goes back to the previous version.
 
-**The server behind it all.** I run my own Linux machine: Docker, Nginx, HTTPS, backups, and monitoring with Prometheus and Grafana.
+**[See webdz](https://webdz.dhiae.space)** or [create a shop](https://webdz.dhiae.space/inscription). I design, build and host it. The code is private, and the shop in the picture is invented.
+
+## Other work
+
+- **My own server.** About twenty sites and services on Ubuntu with Docker, PM2, Nginx and HTTPS, monitored with Prometheus, Grafana and Loki, and backed up every night.
+- **Networks and distributed systems.** Lab work with SDN controllers (Ryu, POX) in Mininet, traffic classification with scikit-learn, and LTE simulation with ns-3.
+- **CowCar.** An Android app in Java and SQL Server to manage a cattle farm, with a QR code for each animal.
+
+There are more details and pictures on [my portfolio](https://portfolio.dhiae.space/projects?lang=en).
 
 ## Tools I use
 
 - **Front end:** React, Next.js, TypeScript, Tailwind CSS
-- **Back end:** Node.js, Express, MongoDB, PostgreSQL, MySQL
-- **Hosting:** Linux, Docker, Nginx, PM2, Prometheus, Grafana
-- **Other:** C# (CS2 plugins), discord.js, Telegram bots
+- **Back end:** Node.js, Express, MongoDB, PostgreSQL, MySQL, Python (Flask)
+- **Servers:** Linux, Docker, Nginx, PM2, Bash, Prometheus, Grafana
 
 ## Studies
 
-Master's degree in Networks and Distributed Systems at USTHB, Algiers (second year).
+Second year of a Master's degree in Networks and Distributed Systems at USTHB, Algiers.
