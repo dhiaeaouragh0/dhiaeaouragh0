@@ -15,7 +15,7 @@ A seller signs up and gets a shop at their own address, in French and Arabic. Cu
 - **For the seller:** products and stock, orders to confirm by phone, delivery prices for each wilaya, promotions, abandoned carts, fraud checks and Telegram order alerts.
 - **Under the hood:** one Node.js and MongoDB API for all the shops, a React dashboard, and a separate Node.js app that draws every shop on the server. Automated tests run before the API and the shops go live, and a release that fails to start goes back to the previous version.
 
-**[See webdz](https://webdz.dhiae.space)** or [create a shop](https://webdz.dhiae.space/inscription). I design, build and host it. The code is private, and the shop in the picture is invented.
+**[See webdz](https://webdz.dhiae.space)** or [create a shop](https://webdz.dhiae.space/inscription). There are more pictures and a diagram on [the project page](https://github.com/dhiaeaouragh0/webdz). I design, build and host it. The code is private, and the shop in the picture is invented.
 
 ## Other work
 
